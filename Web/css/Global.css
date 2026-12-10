@@ -11,7 +11,7 @@ body{
     background-position: top left;
     background-repeat: no-repeat;
      */
-   
+   @media (width > 600px) {
 background-image:
     url("../img/poster\ 2.png"),
     linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
@@ -20,15 +20,15 @@ background-size: 100%, 100%;
 background-position: top left, center;
 background-repeat: no-repeat, no-repeat;
 
-   /*  background: #E70604;
+  
+}
+     /*  background: #E70604;
     background: linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%); */
     font-family: "Raleway", sans-serif;
     font-optical-sizing: auto;
     font-weight: 300;
     font-style: normal;
     margin: auto;
-
-    
 }
 nav{
     /* background-color: #e70604; */

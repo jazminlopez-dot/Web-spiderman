@@ -1,0 +1,60 @@
+@media( width < 600px) {
+    nav{
+    display: flex;
+    flex-direction: column;
+/*     gap: 4px;
+ */    
+}
+
+    body {
+        background-image:  
+        url("../img/poster\ 2.png"),
+        linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
+        background-size: 100%, 100%;
+background-position: center;
+background-repeat: no-repeat, no-repeat;
+    }
+    .intro {
+        font-size: 8pt;
+        text-align: left;
+
+    padding: 0 20px 50px 20px;
+    }
+    #genero {
+        font-size: 12pt;
+        text-align: left;
+        padding: 0 20px 20px 20px;
+    }
+    .texto{
+    text-align: center;
+    margin-top: 248px;
+    color: white;
+}
+p {
+    padding: 0 6px 0 6px;
+}
+a{
+    font-size: small;
+    background-color: #E70604;
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    padding: 0px 8px 0px 8px;
+    margin: 2px;
+    box-shadow: 1px 1px 5px rgb(2, 2, 2);
+    position: sticky;
+
+
+}
+.sobrepeli{
+    margin: 0 100px 0 0;
+}
+.sinopsis{
+    display: flex;
+    flex-direction: column;
+    padding: 0 100px 0 0px;
+}
+.trailer {
+    width: 100px;
+}
+}
