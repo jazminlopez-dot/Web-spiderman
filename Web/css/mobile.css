@@ -90,8 +90,8 @@
     }
 
     .sin {
-        width: 100%;
-        max-width: 60ch;
+        /* width: 100%; */
+        width: 400px;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 0 0;
@@ -128,8 +128,8 @@
     }
 
     #glasgow {
-        width: 100%;
-        max-width: 60ch;
+
+        width: 400px;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 0 0;
@@ -162,8 +162,8 @@
     }
 
     #pp {
-        width: 100%;
-        max-width: 60ch;
+    
+        width: 400px;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 7px 0;
@@ -184,7 +184,7 @@
 
     .parrafo {
         width: 100%;
-        max-width: 60ch;
+        max-width: 400px;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 0 0;
@@ -275,7 +275,7 @@
     }
 
     #lista {
-        width: 50ch;
+        width: 400px;
         margin: 0 auto;
         padding: 0;
         color: rgb(0, 0, 0);
