@@ -1,23 +1,24 @@
 * {
     box-sizing: border-box;
 }
+
 @media(width < 600px) {
     nav {
-          width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    gap: 5px;
-       /*  display: flex;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 5px;
+        /*  display: flex;
         flex-direction: row;
         position: static;
         
         background-color: #E70604;
         border-radius: 0;
         padding: 0; */
-        
+
     }
 
     a {
@@ -27,22 +28,22 @@
         color: white;
         padding: 2px;
         max-width: 100%;
-    box-sizing: border-box;
+        box-sizing: border-box;
         /* position: absolute; */
         text-decoration: none;
         box-shadow: none;
         text-shadow: none;
         /* padding: 12px 18px; */
         /* box-shadow: 1px 1px 5px rgb(2, 2, 2); */
-        
+
     }
 
     .home {
         background-image:
             url("../img/poster\ 2.png"),
             linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
-      
-            background-size: 100%, 100%;
+
+        background-size: 100%, 100%;
         background-position: center;
         background-repeat: no-repeat;
     }
@@ -51,7 +52,7 @@
         background-image:
             linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
         background-size: 100%, 100%;
-        
+
         background-position: center;
         background-repeat: no-repeat;
     }
@@ -80,7 +81,7 @@
         padding: 0 6px 0 6px;
     }
 
-   
+
 
     .sinopsis {
         display: flex;
@@ -110,15 +111,16 @@
     }
 
     .sin {
-        
+
         width: 80%;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 0 0;
         color: black;
     }
+
     .pad {
-width: 80%;
+        width: 80%;
 
     }
 
@@ -132,7 +134,7 @@ width: 80%;
         flex-direction: column;
         align-items: flex-start;
         width: 100%;
-        
+
     }
 
     h1 {
@@ -154,7 +156,7 @@ width: 80%;
 
     #glasgow {
 
-       width: 80%;
+        width: 80%;
         font-size: 10pt;
         padding: 0;
         margin: 4px 0 0 0;
@@ -187,7 +189,7 @@ width: 80%;
     }
 
     #pp {
-    
+
         width: 400px;
         font-size: 10pt;
         padding: 0;
@@ -292,7 +294,7 @@ width: 80%;
     .sub {
         width: 300px;
         font-size: medium;
-        
+
         padding: 0;
         margin: 6px 0 6px 0;
         color: red;
@@ -312,7 +314,7 @@ width: 80%;
     .muchas {
         width: 300px;
         margin: 0 auto;
-        
+
         padding: 0;
         color: rgb(0, 0, 0);
         font-size: 10pt;
@@ -371,9 +373,9 @@ width: 80%;
 
     button {
         background-color: red;
-    border: none;
-    outline: none;
-    box-shadow:none;
+        border: none;
+        outline: none;
+        box-shadow: none;
 
         border-color: none;
         background-color: rgb(35, 2, 249);
@@ -386,66 +388,80 @@ width: 80%;
         width: 120px;
         margin: 20px 20px 20px 8px;
     }
+
     .confirmado {
-        color: white;
+        text-align: center;
+        background-color: none;
+        box-shadow: none;
+        color: rgb(0, 0, 0);
         font-size: 15pt;
-    }
-    .gracias
-    {color: white;
-        font-size: 12pt;
 
     }
-    #contact {
-        
-       font-weight: 700;
-    font-size: 30px;
-    margin: 8px 0px 0 0;
-    font-size: large;
+
+    .gracias {
+        color: rgb(0, 0, 0);
+        font-size: 12pt;
+        text-align: center;
+
+
     }
+
+    #contact {
+
+        font-weight: 700;
+        font-size: 30px;
+        margin: 8px 0px 0 0;
+        font-size: large;
+    }
+
     .flex2 {
         display: flex;
         flex-direction: column;
     }
+
     .botones {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    margin: 30px auto;
-}
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin: 30px auto;
+    }
 
-#contact {
-    width: 100%;
-    text-align: center;
-    padding: 0;
-    margin: 10px 0;
-}
+    #contact {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+        margin: 10px 0;
+    }
 
-#Tracker {
-    display: inline-block;
-    position: static;
-    padding: 5px 12px;
-    text-align: center;
-}
+    #Tracker {
+        display: inline-block;
+        position: static;
+        padding: 5px 12px;
+        text-align: center;
+    }
 
-.e404{
- color: white;
-}
+    .e404 {
+        color: rgb(0, 0, 0);
+        text-align: center;
+    }
 
-#footer {
-       font-size: 10px;
-    text-align: center;
-    color: white;
-    background-color: rgb(33, 33, 185);
-   width: 100%;
-   max-width: 100%;
-    box-sizing: border-box;
-    position: static;
-    bottom: 0;
-      
-}
-.Soundtrack {
-    width: 400px;
-}
+    #footer {
+        font-size: 10px;
+        text-align: center;
+        color: white;
+        background-color: rgb(33, 33, 185);
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        position: static;
+        position: fixed;
+        bottom: 0;
+
+    }
+
+    .Soundtrack {
+        width: 400px;
+    }
 }

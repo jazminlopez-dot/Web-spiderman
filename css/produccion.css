@@ -1,4 +1,4 @@
-body{
+body {
     background-image: url(../img/clark-gu-x1-4c42c8k4-unsplash.png);
     background-position: sticky;
     background-size: cover;
@@ -13,8 +13,8 @@ h1 {
 }
 
 .bold {
- font-weight: 700;
- margin: 10px 0 0 0;
+    font-weight: 700;
+    margin: 10px 0 0 0;
 }
 
 .parrafo {

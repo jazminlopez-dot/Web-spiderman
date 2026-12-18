@@ -1,36 +1,40 @@
-*{
-box-sizing: border-box;
-margin: 0; 
-padding: 0;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-body{
-/* 
+body {
+
+    /* 
     background-image: url(../img/poster\ 2.png);
     background-size: 100%;
     background-position: top left;
     background-repeat: no-repeat;
      */
-   @media (width > 600px) {
-background-image:
-    url("../img/poster\ 2.png"),
-    linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
+    @media (width > 600px) {
+        background-image:
+            url("../img/poster\ 2.png"),
+            linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%);
 
-background-size: 100%, 100%;
-background-position: top left, center;
-background-repeat: no-repeat, no-repeat;
+        background-size: 100%, 100%;
+        background-position: top left, center;
+        background-repeat: no-repeat, no-repeat;
 
-  
-}
-     /*  background: #E70604;
+
+    }
+
+    /*  background: #E70604;
     background: linear-gradient(0deg, rgba(231, 6, 4, 1) 0%, rgba(255, 233, 239, 1) 100%); */
-    font-family: "Raleway", sans-serif;
+    font-family: "Raleway",
+    sans-serif;
     font-optical-sizing: auto;
     font-weight: 300;
     font-style: normal;
     margin: auto;
 }
-nav{
+
+nav {
     /* background-color: #e70604; */
     display: flex;
     flex-direction: row;
@@ -39,7 +43,7 @@ nav{
     border: #E70604;
 }
 
-a{
+a {
     background-color: #E70604;
     border-radius: 20px;
     color: white;
@@ -51,19 +55,20 @@ a{
 
 
 }
+
 /* header{
     background-color: #e70604;
 } */
 
-#centro{ 
+#centro {
     text-align: center;
     font-size: 17px;
     font-weight: 700;
 }
 
-.texto{
+.texto {
     text-align: center;
-    margin: 540px 0 0 0 ;
+    margin: 540px 0 0 0;
     color: white;
 }
 
@@ -72,7 +77,11 @@ a{
 #genero {
     font-size: 20px;
 }
-h2,h3,h4, h5 {
+
+h2,
+h3,
+h4,
+h5 {
     padding: 10px;
 }
 
@@ -107,7 +116,7 @@ p {
 
 .produ {
     margin: 0 300px 0px 30px;
-    
+
 }
 
 #mas {
@@ -115,7 +124,7 @@ p {
 }
 
 .rodaje {
-    margin: 20px 0 0 20px ;
+    margin: 20px 0 0 20px;
 }
 
 .img {
@@ -141,7 +150,7 @@ p {
 }
 
 #footer {
-    
+
     font-size: 15px;
     text-align: center;
     color: white;
@@ -158,103 +167,104 @@ header {
 }
 
 .scale-up-hor-right {
-	-webkit-animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
-	        animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    -webkit-animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+    animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
 }
 
 @-webkit-keyframes scale-up-hor-right {
-  0% {
-    -webkit-transform: scaleX(0.4);
-            transform: scaleX(0.4);
-    -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
-  }
-  100% {
-    -webkit-transform: scaleX(1);
-            transform: scaleX(1);
-    -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
-  }
+    0% {
+        -webkit-transform: scaleX(0.4);
+        transform: scaleX(0.4);
+        -webkit-transform-origin: 100% 100%;
+        transform-origin: 100% 100%;
+    }
+
+    100% {
+        -webkit-transform: scaleX(1);
+        transform: scaleX(1);
+        -webkit-transform-origin: 100% 100%;
+        transform-origin: 100% 100%;
+    }
 }
+
 @keyframes scale-up-hor-right {
-  0% {
-    -webkit-transform: scaleX(0.4);
-            transform: scaleX(0.4);
-    -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
-  }
-  100% {
-    -webkit-transform: scaleX(1);
-            transform: scaleX(1);
-    -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
-  }
+    0% {
+        -webkit-transform: scaleX(0.4);
+        transform: scaleX(0.4);
+        -webkit-transform-origin: 100% 100%;
+        transform-origin: 100% 100%;
+    }
+
+    100% {
+        -webkit-transform: scaleX(1);
+        transform: scaleX(1);
+        -webkit-transform-origin: 100% 100%;
+        transform-origin: 100% 100%;
+    }
 }
 
 .holographic-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #000;
 }
 
 .holographic-card {
-     display: inline-flex;
-  justify-content: center;
-  align-items: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
 
-  width: fit-content;
-  padding: 8px 20px;
+    width: fit-content;
+    padding: 8px 20px;
 
-  background-color: #E70604;
+    background-color: #E70604;
     border-radius: 20px;
     color: white;
     text-decoration: none;
-   
+
     margin: 10px;
     box-shadow: 1px 1px 5px rgb(2, 2, 2);
     position: sticky;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-  border-radius: 15px;
-  transition: all 0.5s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    transition: all 0.5s ease;
 }
 
 .holographic-card h1 {
-  color: rgb(8, 0, 255);
-  font-size: 2rem;
-  position: relative;
-  z-index: 2;
+    color: rgb(8, 0, 255);
+    font-size: 2rem;
+    position: relative;
+    z-index: 2;
 }
 
 .holographic-card::before {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: linear-gradient(
-    0deg, 
-    transparent, 
-    transparent 30%, 
-    rgba(55, 0, 255, 0.3)
-  );
-  transform: rotate(-45deg);
-  transition: all 0.5s ease;
-  opacity: 0;
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(0deg,
+            transparent,
+            transparent 30%,
+            rgba(55, 0, 255, 0.3));
+    transform: rotate(-45deg);
+    transition: all 0.5s ease;
+    opacity: 0;
 }
 
 .holographic-card:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 20px rgba(128, 1, 1, 0.5);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(128, 1, 1, 0.5);
 }
 
 .holographic-card:hover::before {
-  opacity: 1;
-  transform: rotate(-45deg) translateY(100%);
+    opacity: 1;
+    transform: rotate(-45deg) translateY(100%);
 }

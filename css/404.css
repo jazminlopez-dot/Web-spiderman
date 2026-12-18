@@ -1,91 +1,97 @@
-
-*{
-box-sizing: border-box;
-margin: 0; 
-padding: 0;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
+
 body {
-     background-image: url(../img/clark-gu-x1-4c42c8k4-unsplash.png);
-    background-size: cover;
-    color: white;
-     font-family: "Raleway", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-    margin: auto;
+  background-image: url(../img/clark-gu-x1-4c42c8k4-unsplash.png);
+  background-size: cover;
+  color: white;
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  margin: auto;
 }
 
-nav{
-    /* background-color: #e70604; */
-    display: flex;
-    flex-direction: row;
-    border-radius: 10px;
-    padding: 50px;
-    border: #E70604;
+nav {
+  /* background-color: #e70604; */
+  display: flex;
+  flex-direction: row;
+  border-radius: 10px;
+  padding: 50px;
+  border: #E70604;
 }
 
-a{
-    background-color: #E70604;
-    border-radius: 20px;
-    color: white;
-    text-decoration: none;
-    padding: 8px 12px 8px 12px;
-    margin: 5px;
-    box-shadow: 1px 1px 5px rgb(2, 2, 2);
-    position: sticky;
- font-weight: 700;
+a {
+  background-color: #E70604;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px 8px 12px;
+  margin: 5px;
+  box-shadow: 1px 1px 5px rgb(2, 2, 2);
+  position: sticky;
+  font-weight: 700;
 
 }
+
 #footer {
-    font-size: 15px;
-    text-align: center;
-    color: white;
-    background-color: rgb(33, 33, 185);
-    padding: 30px;
-    margin: 18px 0 0 0;
-    position: sticky;
-    bottom: 0;
+  font-size: 15px;
+  text-align: center;
+  color: white;
+  background-color: rgb(33, 33, 185);
+  padding: 30px;
+  margin: 18px 0 0 0;
+  position: sticky;
+  bottom: 0;
 }
 
 header {
-    position: sticky;
-    top: 0;
+  position: sticky;
+  top: 0;
 }
+
 h1 {
-    padding: 50px 0 0 0;
-    text-align: center;
+  padding: 50px 0 0 0;
+  text-align: center;
 }
+
 .scale-up-hor-right {
-	-webkit-animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
-	        animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  -webkit-animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+  animation: scale-up-hor-right 0.4s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
 }
 
 @-webkit-keyframes scale-up-hor-right {
   0% {
     -webkit-transform: scaleX(0.4);
-            transform: scaleX(0.4);
+    transform: scaleX(0.4);
     -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
+    transform-origin: 100% 100%;
   }
+
   100% {
     -webkit-transform: scaleX(1);
-            transform: scaleX(1);
+    transform: scaleX(1);
     -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
+    transform-origin: 100% 100%;
   }
 }
+
 @keyframes scale-up-hor-right {
   0% {
     -webkit-transform: scaleX(0.4);
-            transform: scaleX(0.4);
+    transform: scaleX(0.4);
     -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
+    transform-origin: 100% 100%;
   }
+
   100% {
     -webkit-transform: scaleX(1);
-            transform: scaleX(1);
+    transform: scaleX(1);
     -webkit-transform-origin: 100% 100%;
-            transform-origin: 100% 100%;
+    transform-origin: 100% 100%;
   }
 }
 
@@ -98,7 +104,7 @@ h1 {
 }
 
 .holographic-card {
-     display: inline-flex;
+  display: inline-flex;
   justify-content: center;
   align-items: center;
 
@@ -106,13 +112,13 @@ h1 {
   padding: 8px 20px;
 
   background-color: #E70604;
-    border-radius: 20px;
-    color: white;
-    text-decoration: none;
-   
-    margin: 10px;
-    box-shadow: 1px 1px 5px rgb(2, 2, 2);
-    position: sticky;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+
+  margin: 10px;
+  box-shadow: 1px 1px 5px rgb(2, 2, 2);
+  position: sticky;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -136,12 +142,10 @@ h1 {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: linear-gradient(
-    0deg, 
-    transparent, 
-    transparent 30%, 
-    rgba(55, 0, 255, 0.3)
-  );
+  background: linear-gradient(0deg,
+      transparent,
+      transparent 30%,
+      rgba(55, 0, 255, 0.3));
   transform: rotate(-45deg);
   transition: all 0.5s ease;
   opacity: 0;

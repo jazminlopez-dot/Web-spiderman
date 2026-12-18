@@ -1,15 +1,15 @@
-*{
-box-sizing: border-box;
-margin: 0; 
-padding: 0;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     min-height: 100vh;
-   /*  display: flex;
+    /*  display: flex;
     flex-direction: column;
     /* flex-wrap: wrap; */
-   /*  justify-content: space-between; */ 
+    /*  justify-content: space-between; */
     background-image: url(../img/clark-gu-x1-4c42c8k4-unsplash.png);
     background-size: cover;
     /* background: #E70604;
@@ -63,7 +63,7 @@ p {
 }
 
 
- .sinopsis{
+.sinopsis {
     display: flex;
     flex-direction: row;
     /* flex-wrap: wrap; */
@@ -71,15 +71,17 @@ p {
     justify-content: center;
     align-items: center;
     gap: 8px;
-    
-    
+
+
 }
-.sin{
+
+.sin {
     width: 80ch;
 }
-iframe{
 
-  width: 90vh;
+iframe {
+
+    width: 90vh;
 
 }
 
@@ -90,39 +92,44 @@ iframe{
     justify-content: center;
     align-items: center;
     gap: 20px;
-    
+
 
 }
+
 .tom {
     border-radius: 15px;
     /* background-color: #2136f4; */
-   /*  padding: 20px 15px 20px 15px ; */
-     transition: transform 0.3s ease;
-     box-shadow: 1px 1px 5px rgb(2, 2, 2);
+    /*  padding: 20px 15px 20px 15px ; */
+    transition: transform 0.3s ease;
+    box-shadow: 1px 1px 5px rgb(2, 2, 2);
 }
 
 .tom:hover {
     transform: scale(1.03);
     cursor: pointer;
 }
+
 .escocia {
-     border-radius: 15px;
+    border-radius: 15px;
     /* background-color: #2136f4; */
-   /*  padding: 20px 15px 20px 15px ; */
+    /*  padding: 20px 15px 20px 15px ; */
     box-shadow: 1px 1px 5px rgb(2, 2, 2);
     transition: transform 0.3s ease;
 }
+
 .escocia:hover {
     transform: scale(1.03);
     cursor: pointer;
 }
+
 .gente {
-     border-radius: 15px;
-   /*  background-color: #2136f4; */
-   /*  padding: 20px 15px 20px 15px ; */
-   box-shadow: 1px 1px 5px rgb(2, 2, 2);
+    border-radius: 15px;
+    /*  background-color: #2136f4; */
+    /*  padding: 20px 15px 20px 15px ; */
+    box-shadow: 1px 1px 5px rgb(2, 2, 2);
     transition: transform 0.3s ease;
 }
+
 .gente:hover {
     transform: scale(1.03);
     cursor: pointer;
